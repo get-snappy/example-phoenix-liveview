@@ -1,0 +1,4 @@
+test_command: "EX_SNAPPY_ENABLED=true mix test"
+browsers:
+  - "chrome"
+local_dist_dir: "priv/static"

@@ -1,0 +1,5 @@
+_build/
+deps/
+node_modules/
+.snappy-dry-run/
+get-snappy.log
